@@ -19,7 +19,7 @@ export default function AboutHeroSection() {
 
           <h1
             id="about-hero-heading"
-            className="mt-0 mb-5 font-heading text-[clamp(32px,4.2vw,50px)] font-extrabold leading-[1.15] tracking-[-0.04em] text-text-inverse"
+            className="mt-0 mb-5 font-heading text-[clamp(32px,4.2vw,50px)] font-extrabold leading-[1.15] tracking-[-0.01em] text-text-inverse"
           >
             {aboutHeroData.title}
           </h1>

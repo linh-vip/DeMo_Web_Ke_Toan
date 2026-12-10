@@ -19,7 +19,7 @@ export default function AboutCtaSection() {
             </span>
             <h2
               id="about-cta-heading"
-              className="mt-4 mb-3 font-heading text-[clamp(26px,3vw,36px)] font-bold leading-[1.22] tracking-[-0.03em] text-text-inverse"
+              className="mt-4 mb-3 font-heading text-[clamp(26px,3vw,36px)] font-bold leading-[1.22] tracking-[-0.01em] text-text-inverse"
             >
               {aboutCtaData.title}
             </h2>

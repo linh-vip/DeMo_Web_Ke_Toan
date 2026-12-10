@@ -89,7 +89,7 @@ export default function MetricsSection() {
                   : ''
               }`}
             >
-              <div className="font-heading text-4xl font-extrabold leading-[1.1] tracking-[-0.05em] tabular-nums text-brand-primary dark:text-brand-lime max-[620px]:text-3xl">
+              <div className="font-heading text-4xl font-extrabold leading-[1.1] tracking-[-0.015em] tabular-nums text-brand-primary dark:text-brand-lime max-[620px]:text-3xl">
                 <MetricCounter target={metric.target} suffix={metric.suffix} />
               </div>
               <div className="mt-2 text-sm font-bold leading-[1.4] text-text-primary">

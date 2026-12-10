@@ -102,7 +102,7 @@ export default function PricingSection({
                   </span>
                 )}
                 <h3
-                  className={`m-0 font-heading text-xl font-bold leading-[1.35] tracking-[-0.02em] ${
+                  className={`m-0 font-heading text-xl font-bold leading-[1.35] tracking-normal ${
                     isPopular
                       ? 'text-text-inverse'
                       : 'text-brand-primary dark:text-text-primary'
@@ -129,7 +129,7 @@ export default function PricingSection({
                 >
                   <div className="flex items-baseline gap-1.5">
                     <span
-                      className={`whitespace-nowrap font-heading text-[clamp(24px,2.2vw,32px)] font-extrabold leading-[1.15] tracking-[-0.04em] tabular-nums max-[620px]:text-2xl ${
+                      className={`whitespace-nowrap font-heading text-[clamp(24px,2.2vw,32px)] font-extrabold leading-[1.15] tracking-[-0.01em] tabular-nums max-[620px]:text-2xl ${
                         isPopular
                           ? 'text-brand-lime'
                           : 'text-brand-primary dark:text-brand-lime'

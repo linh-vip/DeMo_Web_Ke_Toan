@@ -8,13 +8,13 @@ export default function NotFoundPage() {
     >
       <div className="mx-auto w-[min(1160px,calc(100%-52px))] max-[900px]:w-[min(calc(100%-42px),720px)] max-[620px]:w-[calc(100%-36px)]">
         <div className="mx-auto max-w-[640px] rounded-lg border border-border-subtle bg-bg-paper px-8 py-12 text-center shadow-md max-[620px]:px-5 max-[620px]:py-9">
-          <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase leading-[1.4] tracking-[0.14em] text-accent-eyebrow before:h-[2px] before:w-[18px] before:bg-brand-gold before:content-['']">
+          <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase leading-[1.4] tracking-[0.1em] text-accent-eyebrow before:h-[2px] before:w-[18px] before:bg-brand-gold before:content-['']">
             Lỗi 404 • Không tìm thấy trang
           </span>
 
           <h1
             id="not-found-heading"
-            className="mt-0 mb-3 font-heading text-[clamp(28px,3.2vw,38px)] font-bold leading-[1.2] tracking-[-0.04em] text-brand-primary dark:text-text-primary"
+            className="mt-0 mb-3 font-heading text-[clamp(28px,3.2vw,38px)] font-bold leading-[1.2] tracking-[-0.01em] text-brand-primary dark:text-text-primary"
           >
             Đường dẫn không tồn tại hoặc đã được di chuyển
           </h1>

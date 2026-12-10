@@ -49,12 +49,12 @@ export default function StoryAndLegalSection() {
     >
       <div className="mx-auto grid w-[min(1160px,calc(100%-52px))] grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10 max-[900px]:w-[min(calc(100%-42px),720px)] max-[620px]:w-[calc(100%-36px)]">
         <div className="reveal lg:col-span-7">
-          <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase leading-[1.4] tracking-[0.14em] text-accent-eyebrow before:h-[2px] before:w-[18px] before:bg-brand-gold before:content-['']">
+          <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase leading-[1.4] tracking-[0.1em] text-accent-eyebrow before:h-[2px] before:w-[18px] before:bg-brand-gold before:content-['']">
             Hành trình &amp; Sứ mệnh
           </span>
           <h2
             id="story-legal-heading"
-            className="mt-0 mb-5 font-heading text-[clamp(28px,3.2vw,38px)] font-bold leading-[1.22] tracking-[-0.03em] text-brand-primary dark:text-text-primary"
+            className="mt-0 mb-5 font-heading text-[clamp(28px,3.2vw,38px)] font-bold leading-[1.22] tracking-[-0.01em] text-brand-primary dark:text-text-primary"
           >
             {storyAndLegalData.storyTitle}
           </h2>
@@ -112,7 +112,7 @@ export default function StoryAndLegalSection() {
 
               return (
                 <div key={item.id} className="py-3.5 first:pt-4 last:pb-0">
-                  <dt className="text-xs font-semibold uppercase tracking-[0.06em] text-text-muted">
+                  <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-text-muted">
                     {item.label}
                   </dt>
                   <dd className="mt-1 m-0 flex flex-wrap items-center justify-between gap-2 text-base font-semibold leading-[1.55] text-text-primary">

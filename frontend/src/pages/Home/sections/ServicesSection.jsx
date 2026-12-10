@@ -87,7 +87,7 @@ export default function ServicesSection({ onSelectService }) {
               <div className="mb-[18px] grid h-12 w-12 place-items-center rounded-md border border-border-strong bg-bg-tint text-brand-primary dark:text-brand-lime">
                 {SERVICE_ICONS[service.id]}
               </div>
-              <h3 className="mt-0 mb-2 font-heading text-xl font-bold leading-[1.35] tracking-[-0.02em] text-brand-primary dark:text-text-primary">
+              <h3 className="mt-0 mb-2 font-heading text-xl font-bold leading-[1.35] tracking-normal text-brand-primary dark:text-text-primary">
                 {service.title}
               </h3>
               <p className="m-0 text-sm leading-[1.7] text-text-secondary">

@@ -15,13 +15,13 @@ export default function SectionHeader({
       } ${compactBottom ? 'mb-6' : 'mb-[44px] max-[620px]:mb-[30px]'}`}
     >
       {eyebrow && (
-        <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase leading-[1.4] tracking-[0.14em] text-accent-eyebrow before:h-[2px] before:w-[18px] before:bg-brand-gold before:content-['']">
+        <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase leading-[1.4] tracking-[0.1em] text-accent-eyebrow before:h-[2px] before:w-[18px] before:bg-brand-gold before:content-['']">
           {eyebrow}
         </span>
       )}
       <h2
         id={titleId}
-        className="m-0 font-heading text-[clamp(32px,3.4vw,44px)] font-bold leading-[1.2] tracking-[-0.04em] text-brand-primary dark:text-text-primary"
+        className="m-0 font-heading text-[clamp(32px,3.4vw,44px)] font-bold leading-[1.2] tracking-[-0.01em] text-brand-primary dark:text-text-primary"
       >
         {title}
       </h2>

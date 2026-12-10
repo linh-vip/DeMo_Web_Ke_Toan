@@ -26,9 +26,9 @@ export default function HeroSection() {
             <span>Chuẩn mực Kế toán Việt Nam &amp; Pháp luật Thuế hiện hành</span>
           </div>
 
-          <h1 className="mt-0 mb-5 max-w-[650px] font-heading text-[clamp(36px,4.6vw,56px)] font-extrabold leading-[1.14] tracking-[-0.04em] text-text-inverse max-[620px]:text-[clamp(32px,9.5vw,44px)]">
+          <h1 className="mt-0 mb-5 max-w-[650px] font-heading text-[clamp(36px,4.6vw,56px)] font-extrabold leading-[1.14] tracking-[-0.015em] text-text-inverse max-[620px]:text-[clamp(32px,9.5vw,44px)]">
             Giải pháp Kế toán &amp; Thuế trọn gói –
-            <span className="mt-2 block font-serif text-[0.82em] font-semibold italic leading-[1.24] tracking-[-0.01em] text-brand-lime">
+            <span className="mt-2 block font-serif text-[0.82em] font-semibold italic leading-[1.24] tracking-normal text-brand-lime">
               An tâm vận hành, tối ưu chi phí
             </span>
           </h1>
@@ -116,7 +116,7 @@ export default function HeroSection() {
           <div className="relative ml-auto max-w-[520px] rotate-[1deg] rounded-lg border border-text-inverse/72 bg-bg-paper p-[22px] text-text-primary shadow-[0_32px_80px_rgba(0,0,0,0.25)] dark:border-border-strong max-[1050px]:p-[18px] max-[900px]:mx-auto max-[900px]:rotate-0 max-[620px]:w-full max-[620px]:p-4">
             <div className="flex items-center justify-between gap-3 border-b border-border-subtle pb-4 max-[620px]:flex-wrap">
               <div className="flex flex-col">
-                <span className="text-xs font-bold uppercase leading-[1.4] tracking-[0.06em] text-text-muted">
+                <span className="text-xs font-bold uppercase leading-[1.4] tracking-[0.08em] text-text-muted">
                   Báo cáo Quản trị &amp; Thuế
                 </span>
                 <strong className="mt-1 font-heading text-base font-bold leading-[1.35] text-brand-primary dark:text-text-primary">
@@ -137,7 +137,7 @@ export default function HeroSection() {
                 <span className="block text-xs leading-[1.4] text-text-muted">
                   Chi phí thuế tối ưu
                 </span>
-                <strong className="mt-1 mb-0.5 block font-heading text-2xl font-extrabold leading-[1.2] tracking-[-0.04em] tabular-nums text-success">
+                <strong className="mt-1 mb-0.5 block font-heading text-2xl font-extrabold leading-[1.2] tracking-[-0.01em] tabular-nums text-success">
                   -18.4%
                 </strong>
                 <span className="block text-xs leading-[1.4] text-text-muted">
@@ -148,7 +148,7 @@ export default function HeroSection() {
                 <span className="block text-xs leading-[1.4] text-text-muted">
                   Hồ sơ đúng hạn
                 </span>
-                <strong className="mt-1 mb-0.5 block font-heading text-2xl font-extrabold leading-[1.2] tracking-[-0.04em] tabular-nums text-brand-primary dark:text-brand-lime">
+                <strong className="mt-1 mb-0.5 block font-heading text-2xl font-extrabold leading-[1.2] tracking-[-0.01em] tabular-nums text-brand-primary dark:text-brand-lime">
                   100%
                 </strong>
                 <span className="block text-xs leading-[1.4] text-text-muted">

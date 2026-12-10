@@ -30,14 +30,14 @@
 ├── README.md
 ├── project.log                                # Nhật ký quá trình khởi tạo và phát triển dự án
 └── frontend/                                  # Ứng dụng React (Vite)
-    ├── index.html                             # Khởi tạo theme sớm, tải Google Fonts (Inter, Plus Jakarta Sans, Lora)
+    ├── index.html                             # Khởi tạo theme sớm, tối ưu tải trang với font Times New Roman
     ├── package.json
     ├── vite.config.js                         # Cấu hình Vite + React + Tailwind CSS v4
     ├── .oxlintrc.json                         # Cấu hình linter (Oxlint)
     └── src/
         ├── App.jsx                            # Bọc AppProvider và AppRouter
         ├── main.jsx                           # Điểm khởi chạy React, nạp index.css
-        ├── index.css                          # Design tokens (:root / .dark), @theme inline, base & utilities (.reveal)
+        ├── index.css                          # Design tokens (:root / .dark), @theme inline (Times New Roman), base & utilities (.reveal)
         │
         ├── assets/
         │   └── images/

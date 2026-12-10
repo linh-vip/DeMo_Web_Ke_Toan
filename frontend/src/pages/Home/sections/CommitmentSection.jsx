@@ -20,7 +20,7 @@ export default function CommitmentSection() {
             </span>
             <h2
               id="commitment-heading"
-              className="mt-[14px] mb-3 font-heading text-[clamp(24px,2.8vw,32px)] font-bold leading-[1.24] tracking-[-0.03em] text-text-inverse"
+              className="mt-[14px] mb-3 font-heading text-[clamp(24px,2.8vw,32px)] font-bold leading-[1.24] tracking-[-0.01em] text-text-inverse"
             >
               {COMMITMENT_BANNER.title}
             </h2>
@@ -55,7 +55,7 @@ export default function CommitmentSection() {
         </div>
 
         <div className="reveal mt-14 mb-6 text-center max-[620px]:mt-10">
-          <h3 className="m-0 font-heading text-2xl font-bold leading-[1.3] tracking-[-0.03em] text-brand-primary dark:text-text-primary">
+          <h3 className="m-0 font-heading text-2xl font-bold leading-[1.3] tracking-[-0.01em] text-brand-primary dark:text-text-primary">
             {TESTIMONIALS_HEADING}
           </h3>
         </div>

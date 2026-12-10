@@ -1,0 +1,287 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+
+  /* Brand & Accent Surfaces/Accents */
+  --mk-brand-primary: #123b30;
+  --mk-brand-deep: #0c2922;
+  --mk-brand-soft: #1e5845;
+  --mk-brand-surface: #173f32;
+  --mk-brand-popular-start: #174b3a;
+  --mk-brand-popular-end: #10362b;
+  --mk-brand-green: #2f754c;
+  --mk-brand-lime: #c9e578;
+  --mk-brand-lime-hover: #d9ef9c;
+  --mk-brand-lime-soft: #dcedaa;
+  --mk-brand-gold: #d5a958;
+  --mk-brand-amber: #9c6c15;
+  --mk-brand-zalo: #0866c6;
+  --mk-accent-eyebrow: #4e6228;
+
+  /* Surface Colors (Warm Cream & Paper) */
+  --mk-bg-cream: #faf8f2;
+  --mk-bg-cream-dark: #f1efe6;
+  --mk-bg-paper: #fffefa;
+  --mk-bg-footer: #102d25;
+  --mk-bg-tint: #eef4df;
+
+  /* Neutral Text Colors (WCAG AA >= 4.5:1 on cream & paper) */
+  --mk-text-primary: #1a2e26;
+  --mk-text-secondary: #3b4d44;
+  --mk-text-muted: #526159;
+  --mk-text-placeholder: #5c6b63;
+
+  /* Inverse Text Colors (on dark forest surfaces) */
+  --mk-text-inverse: #ffffff;
+  --mk-text-inverse-muted: #d4dfd7;
+
+  /* Border, Status & Focus Colors */
+  --mk-border-subtle: #e3e7df;
+  --mk-border-strong: #c5cfc4;
+  --mk-danger: #b83e38;
+  --mk-success: #2f6b3a;
+  --mk-focus-ring: #123b30;
+  --mk-focus-ring-inverse: #c9e578;
+
+  /* Elevation */
+  --mk-shadow-sm: 0 6px 20px rgba(18, 59, 48, 0.05);
+  --mk-shadow-md: 0 18px 40px rgba(18, 59, 48, 0.09);
+  --mk-shadow-lg: 0 24px 60px rgba(18, 59, 48, 0.12);
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Brand & Accent Colors (Deep Forest Slate) */
+  --mk-brand-primary: #123b30;
+  --mk-brand-deep: #0a1510;
+  --mk-brand-soft: #1e5845;
+  --mk-brand-surface: #15261f;
+  --mk-brand-popular-start: #18352a;
+  --mk-brand-popular-end: #0f211a;
+  --mk-brand-green: #5ab880;
+  --mk-brand-lime: #b8dc65;
+  --mk-brand-lime-hover: #cbe884;
+  --mk-brand-lime-soft: #d4ec9a;
+  --mk-brand-gold: #e0b96b;
+  --mk-brand-amber: #e5b756;
+  --mk-brand-zalo: #0866c6;
+  --mk-accent-eyebrow: #b8dc65;
+
+  /* Surface Colors (Deep Forest Slate) */
+  --mk-bg-cream: #0e1a15;
+  --mk-bg-cream-dark: #11201a;
+  --mk-bg-paper: #15261f;
+  --mk-bg-footer: #09120e;
+  --mk-bg-tint: #1d3329;
+
+  /* Neutral Text Colors (WCAG AA >= 4.5:1 on #0E1A15 & #15261F) */
+  --mk-text-primary: #f2f5f3;
+  --mk-text-secondary: #b5c2bb;
+  --mk-text-muted: #9eb0a6;
+  --mk-text-placeholder: #8fa398;
+
+  /* Inverse Text Colors (on dark forest gradients) */
+  --mk-text-inverse: #ffffff;
+  --mk-text-inverse-muted: #d4dfd7;
+
+  /* Border, Status & Focus Colors */
+  --mk-border-subtle: #243b31;
+  --mk-border-strong: #335043;
+  --mk-danger: #f28b82;
+  --mk-success: #7bd88f;
+  --mk-focus-ring: #b8dc65;
+  --mk-focus-ring-inverse: #b8dc65;
+
+  /* Elevation */
+  --mk-shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.28);
+  --mk-shadow-md: 0 18px 40px rgba(0, 0, 0, 0.36);
+  --mk-shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+@theme inline {
+  /* Typography — Families */
+  --font-heading: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-serif: "Lora", "Times New Roman", serif;
+
+  /* Typography — Fixed Scale (minimum 12px across desktop & mobile) */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 32px;
+  --text-4xl: 38px;
+  --text-5xl: 44px;
+
+  /* Brand & Accent Colors (MK Kế toán & Thuế) */
+  --color-brand-primary: var(--mk-brand-primary);
+  --color-brand-deep: var(--mk-brand-deep);
+  --color-brand-soft: var(--mk-brand-soft);
+  --color-brand-surface: var(--mk-brand-surface);
+  --color-brand-popular-start: var(--mk-brand-popular-start);
+  --color-brand-popular-end: var(--mk-brand-popular-end);
+  --color-brand-green: var(--mk-brand-green);
+  --color-brand-lime: var(--mk-brand-lime);
+  --color-brand-lime-hover: var(--mk-brand-lime-hover);
+  --color-brand-lime-soft: var(--mk-brand-lime-soft);
+  --color-brand-gold: var(--mk-brand-gold);
+  --color-brand-amber: var(--mk-brand-amber);
+  --color-brand-zalo: var(--mk-brand-zalo);
+  --color-accent-eyebrow: var(--mk-accent-eyebrow);
+
+  /* Dashboard Chart Colors */
+  --color-chart-forest-top: #3b765c;
+  --color-chart-forest-bottom: #174635;
+  --color-chart-green-top: #d8ec9c;
+  --color-chart-green-bottom: #a9cd59;
+  --color-chart-green-dot: #93bd49;
+
+  /* Surface Colors */
+  --color-bg-cream: var(--mk-bg-cream);
+  --color-bg-cream-dark: var(--mk-bg-cream-dark);
+  --color-bg-paper: var(--mk-bg-paper);
+  --color-bg-footer: var(--mk-bg-footer);
+  --color-bg-tint: var(--mk-bg-tint);
+
+  /* Neutral Text Colors */
+  --color-text-primary: var(--mk-text-primary);
+  --color-text-secondary: var(--mk-text-secondary);
+  --color-text-muted: var(--mk-text-muted);
+  --color-text-placeholder: var(--mk-text-placeholder);
+
+  /* Inverse Text Colors */
+  --color-text-inverse: var(--mk-text-inverse);
+  --color-text-inverse-muted: var(--mk-text-inverse-muted);
+
+  /* Border, Status & Focus Colors */
+  --color-border-subtle: var(--mk-border-subtle);
+  --color-border-strong: var(--mk-border-strong);
+  --color-danger: var(--mk-danger);
+  --color-success: var(--mk-success);
+  --color-focus-ring: var(--mk-focus-ring);
+  --color-focus-ring-inverse: var(--mk-focus-ring-inverse);
+
+  /* Radius & Elevation */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+  --shadow-sm: var(--mk-shadow-sm);
+  --shadow-md: var(--mk-shadow-md);
+  --shadow-lg: var(--mk-shadow-lg);
+
+  /* Hero Bar Chart Animation */
+  --animate-bar-rise: bar-rise 0.85s cubic-bezier(0.2, 0.7, 0.25, 1) both;
+
+  @keyframes bar-rise {
+    from {
+      transform: scaleY(0.2);
+      opacity: 0.45;
+    }
+
+    to {
+      transform: scaleY(1);
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bg-cream);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.65;
+    transition:
+      background-color 200ms ease-out,
+      color 200ms ease-out;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+  }
+
+  /* Prevent iOS Safari auto-zoom by enforcing >= 16px on form controls */
+  input,
+  select,
+  textarea {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--color-text-primary);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-text-placeholder);
+    opacity: 1;
+  }
+
+  /* High-contrast keyboard focus indicator */
+  :focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 3px;
+  }
+
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: none;
+      will-change: auto;
+    }
+  }
+}
+
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+      opacity 0.6s ease,
+      transform 0.6s cubic-bezier(0.2, 0.65, 0.25, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

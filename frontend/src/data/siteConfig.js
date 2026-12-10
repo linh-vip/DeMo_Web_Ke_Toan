@@ -1,10 +1,10 @@
 export const NAV_LINKS = [
-  { href: '#nang-luc', label: 'Năng lực' },
-  { href: '#dich-vu', label: 'Dịch vụ' },
-  { href: '#bang-gia', label: 'Bảng giá' },
-  { href: '#quy-trinh', label: 'Quy trình' },
-  { href: '#cam-ket', label: 'Cam kết' },
-  { href: '#lien-he', label: 'Liên hệ' },
+  { href: '/#nang-luc', label: 'Năng lực' },
+  { href: '/#dich-vu', label: 'Dịch vụ' },
+  { href: '/#bang-gia', label: 'Bảng giá' },
+  { href: '/#quy-trinh', label: 'Quy trình' },
+  { href: '/#cam-ket', label: 'Cam kết' },
+  { href: '/ve-chung-toi', label: 'Về chúng tôi' },
 ];
 
 export const SITE_CONFIG = {
